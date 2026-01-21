@@ -1,5 +1,10 @@
 <?
     session_start();
+    $login_error = $_SESSION['login_error'] ?? '';
+    unset($_SESSION['login_error']);
+
+    $register_error = $_SESSION['register_error'] ?? '';
+    unset($_SESSION['register_error']);
 ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -23,7 +28,13 @@
                 <label for="password">Пароль</label>
                 <input type="password" id="password" name="password" required placeholder="Введите пароль">
             </div>
-            
+
+                <?php if ($login_error): ?>
+                    <div class="error-message">
+                        <p style='color: #d32f2f;background: #ffebee;'><?php echo htmlspecialchars($login_error); ?></p>
+                    </div>
+                <?php endif; ?>
+
             <button type="submit" class="login-button">Войти</button>
             
             <a href="#" class="forgot-password">Забыли пароль?</a>

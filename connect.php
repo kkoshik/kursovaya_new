@@ -1,6 +1,3 @@
-<?
-    session_start();
-?>
 <?php
 $host = 'localhost'; // или ваш хост
 $dbname = 'citystreet_db';

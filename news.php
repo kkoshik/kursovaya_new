@@ -13,7 +13,7 @@
 <body>
     <header class="header">
         <div class="logo-placeholder">
-            <a href="./index.html">
+            <a href="./index.php">
                 <img src="./media/logo.png" alt="logo" id="photo">
             </a>
         </div>

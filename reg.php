@@ -21,7 +21,7 @@
             
             <div class="input-group">
                 <label for="password">Имя</label>
-                <input type="password" id="password" name="password" required placeholder="Введите имя">
+                <input type="username" id="username" name="username" required placeholder="Введите имя">
             </div>
 
             <div class="input-group">

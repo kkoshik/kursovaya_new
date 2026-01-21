@@ -5,7 +5,7 @@ if (!isset($_SESSION['role']) || $_SESSION['role'] != 'admin') {
     header("Location: auth.php");
     exit();
 }
-include 'connect.php';
+include './application/connect.php';
 
 // Обработка удаления
 if (isset($_POST['delete_id'])) {
@@ -39,7 +39,7 @@ $users = $stmt->fetchAll();
     <meta charset="UTF-8">
     <title>Панель администратора</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="./css/admin.css">
 </head>
 <body>
     <div class="container">
@@ -56,10 +56,10 @@ $users = $stmt->fetchAll();
                         <td><?php echo $u['username']; ?></td>
                         <td><?php echo $u['email']; ?></td>
                         <td>
-                            <a href="edit_user.php?id=<?php echo $u['id']; ?>" class="btn btn-warning edit-btn">Edit</a>
+                            <a href="edit_user.php?id=<?php echo $u['id']; ?>" class="edit-btn">Edit</a>
                             <form method="POST" action="admin.php" style="display:inline;">
                                 <input type="hidden" name="delete_id" value="<?php echo $u['id']; ?>">
-                                <button type="submit" class="btn btn-danger delete-btn" onclick="return confirm('Удалить?');">Delete</button>
+                                <button type="submit" class="delete-btn" onclick="return confirm('Удалить?');">Delete</button>
                             </form>
                         </td>
                     </tr>
@@ -67,10 +67,9 @@ $users = $stmt->fetchAll();
             </tbody>
         </table>
         
-        <a href="logout.php" class="btn btn-danger logout-btn">Выйти</a>
-        <a href="add_user.php" class="btn btn-success add-user-btn">Добавить пользователя</a>
-        
-        <!-- Динамическая пагинация -->
+        <a href="./components/logout.php" class="logout-btn">Выйти</a>
+        <a href="add_user.php" class="add-user-btn">Добавить пользователя</a>
+
         <nav aria-label="Pagination">
             <ul class="pagination">
                 <?php for ($i = 1; $i <= $pages; $i++): ?>

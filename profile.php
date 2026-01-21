@@ -4,7 +4,7 @@
     if (!isset($_SESSION['user_id'])) {
         header("Location: auth.php");
     }
-    include 'connect.php';
+    include './application/connect.php';
     $stmt = $pdo->prepare("SELECT * FROM users WHERE id = ?");
     $stmt->execute([$_SESSION['user_id']]);
     $user = $stmt->fetch();
@@ -15,7 +15,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Мой профиль</title>
-    <link rel="stylesheet" href="./profile.css">
+    <link rel="stylesheet" href="./css/profile.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -44,7 +44,7 @@
             <p>Дополнительная информация о пользователе</p>
         </div>
 
-        <a href="logout.php" class="logout-btn">Выйти</a>
+        <a href="./components/logout.php" class="logout-btn">Выйти</a>
     </div>
 
     <footer class="footer">

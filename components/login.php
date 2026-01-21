@@ -1,6 +1,6 @@
 <?php
 session_start();
-include 'connect.php';
+include '../application/connect.php';
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $email = $_POST['email'];
     $stmt = $pdo->prepare("SELECT * FROM users WHERE email = ?");
@@ -12,9 +12,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         $_SESSION['role'] = $user['role'];
 
         if ($user['role'] === 'admin') {
-                        header('Location: admin.php');
+                        header('Location: ../admin.php');
                     } else {
-                        header('Location: profile.php');
+                        header('Location: ../profile.php');
                     }
     } else {
         $error = 'Неверный email или пароль';
@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         }
     if (!empty($error)) {
         $_SESSION['login_error'] = $error;
-        header('Location: auth.php');
+        header('Location: ./auth.php');
         exit;
     }
 ?>

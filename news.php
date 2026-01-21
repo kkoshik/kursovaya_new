@@ -7,7 +7,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Новости</title>
-    <link rel="stylesheet" href="news.css">
+    <link rel="stylesheet" href="./css/news.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -36,7 +36,7 @@
     <section class="news">
         <h2 class="section-title">Последние новости</h2>
         <?php
-            include 'connect.php';
+            include './application/connect.php';
             $stmt = $pdo->query("SELECT * FROM news ORDER BY date DESC");
             $news = $stmt->fetchAll();
         ?>
@@ -52,7 +52,7 @@
                 </div>
             <?php endforeach; ?>
         </div>
-        <!-- <div class="news-container">
+        <div class="news-container">
             <article class="news-card visible">
                 <div class="news-image" style="background-image: url('./media/news1.jpg');"></div>
                 <div class="news-content">
@@ -97,7 +97,7 @@
                     <span class="news-date">02.11.2024</span>
                 </div>
             </article>
-        </div> -->
+        </div>
         
         <button class="show-more-btn" id="showMoreBtn">Показать ещё</button>
     </section>

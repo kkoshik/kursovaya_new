@@ -6,14 +6,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="auth.css">
+    <link rel="stylesheet" href="./css/auth.css">
     <title>Регистрация</title>
 </head>
 <body>
     <div class="login-container">
         <h1 class="login-title">Регистрация</h1>
         
-        <form action="register.php" method="post">
+        <form action="./components/register.php" method="post">
             <div class="input-group">
                 <label for="email">Электронная почта</label>
                 <input type="email" id="email" name="email" required placeholder="пример@mail.com">

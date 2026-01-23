@@ -89,7 +89,7 @@ body {
 }
 
 .entertainment-header {
-    background-image: url("./media/citystreet.jpg");
+    background-image: url("../media/citystreet.jpg");
     background-size: cover;
     color: white;
     padding: 100px 20px;

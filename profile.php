@@ -16,11 +16,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Мой профиль</title>
     <link rel="stylesheet" href="./css/profile.css">
+    <link rel="stylesheet" href="./css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-
+    <header class="header">
+        <div class="logo-placeholder">
+            <a href="./index.php">
+                <img src="./media/logo.png" alt="logo" id="photo">
+            </a>
+        </div>
+        <input type="checkbox" id="burgerToggle" class="burger-toggle">
+        <label for="burgerToggle" class="burger-menu">
+            <div class="burger-line"></div>
+            <div class="burger-line"></div>
+            <div class="burger-line"></div>
+        </label>
+        <nav class="sidebar">
+            <ul style="list-style-type: none;">
+                <li><a href="news.php">Новости</a></li>
+                <li><a href="./razv.php">Развлечения</a></li>
+                <li><a href="./aboutus.php">О нас</a></li>
+                <li><a href="auth.php">Войти</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <div class="profile-container">
         <div class="profile-header">
@@ -73,7 +94,7 @@
         </div>
 
         <div class="copyright">
-            &copy; 2024 ТРК "Сити Центр". Все права защищены.
+            &copy; 2026 ТРК "Сити Центр". Все права защищены.
         </div>
     </footer>
 </body>

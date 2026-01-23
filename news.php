@@ -80,8 +80,8 @@
                 </div>
             </article>
 
-            <article class="news-card hidden">
-                <div class="news-image" style="background-image: url('https://via.placeholder.com/400x250');"></div>
+            <article class="news-card visible">
+                <div class="news-image" style="background-image: url('./media/news1.jpg');"></div>
                 <div class="news-content">
                     <h3>Акция в магазинах одежды</h3>
                     <p>Скидки до 50% на летние коллекции в магазинах Zara, Columbia и Zolla до конца месяца.</p>
@@ -89,12 +89,48 @@
                 </div>
             </article>
 
-            <article class="news-card hidden">
-                <div class="news-image" style="background-image: url('https://via.placeholder.com/400x250');"></div>
+            <article class="news-card visible">
+                <div class="news-image" style="background-image: url('./media/news3.jpg');"></div>
                 <div class="news-content">
                     <h3>Открытие Мини-Рынка</h3>
                     <p>Теперь в нашем комплексе доступен мини-рынок "Фермерский" с натуральной продукцией.</p>
                     <span class="news-date">02.11.2024</span>
+                </div>
+            </article>
+
+            <article class="news-card visible">
+                <div class="news-image" style="background-image: url('./media/news1.jpg');"></div>
+                <div class="news-content">
+                    <h3>День победы</h3>
+                    <p>В этот день мы праздновали великий праздник, угощали гостей полевой кухней и смотрели концерт.</p>
+                    <span class="news-date">09.05.2025</span>
+                </div>
+            </article>
+
+            <article class="news-card visible">
+                <div class="news-image" style="background-image: url('./media/news2.jpg');"></div>
+                <div class="news-content">
+                    <h3>Роза ветров</h3>
+                    <p>Сегодня была зарыта временная капсула на набережной ТРК "Сити Центр"</p>
+                    <span class="news-date">12.02.2025</span>
+                </div>
+            </article>
+
+            <article class="news-card visible">
+                <div class="news-image" style="background-image: url('./media/news3.jpg');"></div>
+                <div class="news-content">
+                    <h3>Открытие мини-рынка</h3>
+                    <p>Теперь в нашем комплексе доступен мини-рынок "Фермерский" с натуральной продукцией.</p>
+                    <span class="news-date">02.11.2024</span>
+                </div>
+            </article>
+
+            <article class="news-card visible">
+                <div class="news-image" style="background-image: url('./media/news1.jpg');"></div>
+                <div class="news-content">
+                    <h3>Акция в магазинах одежды</h3>
+                    <p>Скидки до 50% на летние коллекции в магазинах Zara, Columbia и Zolla до конца месяца.</p>
+                    <span class="news-date">0.06.2025</span>
                 </div>
             </article>
         </div>
@@ -128,7 +164,7 @@
         </div>
 
         <div class="copyright">
-            &copy; 2024 ТРК "Сити Центр". Все права защищены.
+            &copy; 2026 ТРК "Сити Центр". Все права защищены.
         </div>
     </footer>
 </body>
